@@ -3358,40 +3358,6 @@
       "fork": false
     },
     {
-      "key": "MODULE_ACI",
-      "name": "ACI",
-      "repo": "https://github.com/AnchyDev/ACI.git",
-      "description": "AzerothCore Interconnect",
-      "type": "cpp",
-      "category": "tooling",
-      "notes": "DISABLED: no member named 'StringFormatFmt' in namespace 'Acore' \nDiscovered via GitHub topic 'azerothcore-module'",
-      "status": "blocked",
-      "order": 5000,
-      "requires": [],
-      "post_install_hooks": [],
-      "config_cleanup": [],
-      "block_reason": "Compilation error: no member named 'StringFormatFmt' in namespace 'Acore'",
-      "last_modified": "2023-11-17T06:06:28Z",
-      "fork": false
-    },
-    {
-      "key": "MODULE_RAIDTELEPORTER",
-      "name": "RaidTeleporter",
-      "repo": "https://github.com/StealthyApe/RaidTeleporter.git",
-      "description": "Module that adds teleports to Raid bosses for AzerothCore",
-      "type": "cpp",
-      "category": "quality-of-life",
-      "notes": "Discovered via GitHub topic 'azerothcore-module'",
-      "status": "blocked",
-      "order": 5000,
-      "requires": [],
-      "post_install_hooks": [],
-      "config_cleanup": [],
-      "last_modified": "2023-11-06T09:30:35Z",
-      "block_reason": "Auto-disabled: Module not updated in >2 years (last: 2023-11-06)",
-      "fork": false
-    },
-    {
       "key": "MODULE_MOD_LEECH",
       "name": "mod-leech",
       "repo": "https://github.com/ZhengPeiRu21/mod-leech.git",
@@ -3964,22 +3930,6 @@
       "fork": false
     },
     {
-      "key": "MODULE_ARENA_SPECTATOR",
-      "name": "arena-spectator",
-      "repo": "https://github.com/azerothcore/arena-spectator.git",
-      "description": "",
-      "type": "tool",
-      "category": "tooling",
-      "notes": "Discovered via GitHub topic 'azerothcore-tools'",
-      "status": "active",
-      "order": 5000,
-      "requires": [],
-      "post_install_hooks": [],
-      "config_cleanup": [],
-      "last_modified": "2023-11-12T00:54:22Z",
-      "fork": false
-    },
-    {
       "key": "MODULE_LUA_PARAGON_ANNIVERSARY",
       "name": "lua-paragon-anniversary",
       "repo": "https://github.com/iThorgrim/lua-paragon-anniversary.git",
@@ -4299,22 +4249,6 @@
       "post_install_hooks": [],
       "config_cleanup": [],
       "last_modified": "2024-05-27T01:14:20Z",
-      "fork": false
-    },
-    {
-      "key": "MODULE_PORTALS_IN_ALL_CAPITALS",
-      "name": "portals-in-all-capitals",
-      "repo": "https://github.com/azerothcore/portals-in-all-capitals.git",
-      "description": "SQL script to add portals in every capital",
-      "type": "sql",
-      "category": "database",
-      "notes": "Discovered via GitHub topic 'azerothcore-sql'",
-      "status": "active",
-      "order": 5000,
-      "requires": [],
-      "post_install_hooks": [],
-      "config_cleanup": [],
-      "last_modified": "2023-11-03T13:17:51Z",
       "fork": false
     },
     {
@@ -7963,22 +7897,6 @@
       "post_install_hooks": [],
       "config_cleanup": [],
       "last_modified": "2024-01-27T13:15:22Z",
-      "fork": true
-    },
-    {
-      "key": "MODULE_NETHERBOT_DAY36512",
-      "name": "NetherBot",
-      "repo": "https://github.com/Day36512/NetherBot.git",
-      "description": "Netherbot wow addon is tool for NPCBots for TrinityCore and AzerothCore 3.3.5, to help you play with npcbots.",
-      "type": "tool",
-      "category": "tooling",
-      "notes": "Discovered via GitHub topic 'azerothcore-tools'",
-      "status": "active",
-      "order": 5000,
-      "requires": [],
-      "post_install_hooks": [],
-      "config_cleanup": [],
-      "last_modified": "2023-11-22T07:59:11Z",
       "fork": true
     },
     {
@@ -12731,38 +12649,6 @@
       "post_install_hooks": [],
       "config_cleanup": [],
       "last_modified": "2026-11-16T11:29:40Z",
-      "fork": false
-    },
-    {
-      "key": "MODULE_MOD_WORLD_CONFLICTS",
-      "name": "mod-world-conflicts",
-      "repo": "https://github.com/Ildourol/mod-world-conflicts.git",
-      "description": "Generates dynamic open-world PvP skirmishes and continuous dueling activity for playerbots.",
-      "type": "cpp",
-      "category": "uncategorized",
-      "notes": "Discovered via GitHub topic 'azerothcore-module'",
-      "status": "active",
-      "order": 5000,
-      "requires": [],
-      "post_install_hooks": [],
-      "config_cleanup": [],
-      "last_modified": "2026-11-23T14:45:59Z",
-      "fork": false
-    },
-    {
-      "key": "MODULE_MOD_LIVING_CITIES",
-      "name": "mod-living-cities",
-      "repo": "https://github.com/Ildourol/mod-living-cities.git",
-      "description": "Populates capital cities and major hubs (Stormwind, Orgrimmar, Ironforge, etc.) with ambient bot foot traffic.",
-      "type": "cpp",
-      "category": "uncategorized",
-      "notes": "Discovered via GitHub topic 'azerothcore-module'",
-      "status": "active",
-      "order": 5000,
-      "requires": [],
-      "post_install_hooks": [],
-      "config_cleanup": [],
-      "last_modified": "2026-11-23T14:45:51Z",
       "fork": false
     },
     {
