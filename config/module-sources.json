@@ -41,6 +41,10 @@
       "reason": "no upstream activity since 2023-03-08",
       "date": "2026-10-10"
     },
+    "anchydev/aci": {
+      "reason": "no upstream activity since 2023-11-17",
+      "date": "2026-12-02"
+    },
     "anchydev/attriboost": {
       "reason": "archived upstream",
       "date": "2026-10-13"
@@ -109,6 +113,10 @@
       "reason": "no upstream activity since 2021-06-08",
       "date": "2026-10-10"
     },
+    "azerothcore/arena-spectator": {
+      "reason": "no upstream activity since 2023-11-12",
+      "date": "2026-12-02"
+    },
     "azerothcore/azerothcore-exitcode-script": {
       "reason": "no upstream activity since 2022-10-09",
       "date": "2026-10-10"
@@ -152,6 +160,10 @@
     "azerothcore/mysql-tools": {
       "reason": "no upstream activity since 2021-04-21",
       "date": "2026-10-10"
+    },
+    "azerothcore/portals-in-all-capitals": {
+      "reason": "no upstream activity since 2023-11-03",
+      "date": "2026-12-02"
     },
     "azerothcore/spellwork": {
       "reason": "no upstream activity since 2022-01-04",
@@ -213,6 +225,10 @@
       "reason": "no upstream activity since 2023-10-09",
       "date": "2026-10-10"
     },
+    "day36512/netherbot": {
+      "reason": "no upstream activity since 2023-11-22",
+      "date": "2026-12-02"
+    },
     "dimi-dun-morogh/-eluna-wow-scripts": {
       "reason": "no upstream activity since 2023-06-27",
       "date": "2026-10-10"
@@ -261,6 +277,10 @@
       "reason": "no upstream activity since 2023-01-29",
       "date": "2026-10-10"
     },
+    "ildourol/mod-living-cities": {
+      "reason": "archived upstream",
+      "date": "2026-12-02"
+    },
     "ildourol/mod-playerbots-city-life": {
       "reason": "archived upstream",
       "date": "2026-11-01"
@@ -268,6 +288,10 @@
     "ildourol/mod-playerbots-pvp-life": {
       "reason": "archived upstream",
       "date": "2026-11-01"
+    },
+    "ildourol/mod-world-conflicts": {
+      "reason": "archived upstream",
+      "date": "2026-12-02"
     },
     "kjack9/mod-dead-means-dead": {
       "reason": "no upstream activity since 2023-10-22",
@@ -360,6 +384,10 @@
     "shadowveil-wotlk/lua-super-buffernpc": {
       "reason": "no upstream activity since 2023-04-06",
       "date": "2026-10-10"
+    },
+    "stealthyape/raidteleporter": {
+      "reason": "no upstream activity since 2023-11-06",
+      "date": "2026-12-02"
     },
     "talamortis/mod-boss-announcer": {
       "reason": "no upstream activity since 2018-10-08",
