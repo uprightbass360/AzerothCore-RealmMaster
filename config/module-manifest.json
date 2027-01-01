@@ -817,26 +817,6 @@
       "fork": false
     },
     {
-      "key": "MODULE_ACORE_EXCHANGENPC",
-      "name": "Acore_ExchangeNpc",
-      "repo": "https://github.com/55Honey/Acore_ExchangeNpc.git",
-      "type": "lua",
-      "requires": [
-        "MODULE_MOD_ALE"
-      ],
-      "post_install_hooks": [
-        "copy-standard-lua"
-      ],
-      "description": "Lua script for Azerothcore with ElunaLua to spawn an NPC and have it exchange mats as configured.",
-      "category": "npc-service",
-      "status": "active",
-      "order": 5000,
-      "config_cleanup": [],
-      "notes": "Discovered via GitHub topic 'azerothcore-lua'",
-      "last_modified": "2023-12-30T16:16:59Z",
-      "fork": false
-    },
-    {
       "key": "MODULE_ACORE_RECRUITAFRIEND",
       "name": "Acore_RecruitAFriend",
       "repo": "https://github.com/55Honey/Acore_RecruitAFriend.git",
@@ -914,27 +894,6 @@
       "config_cleanup": [],
       "notes": "Discovered via GitHub topic 'azerothcore-lua'",
       "last_modified": "2024-04-04T16:21:19Z",
-      "fork": false
-    },
-    {
-      "key": "MODULE_AZEROTHCORE_LUA_MULTIVENDOR",
-      "name": "AzerothCore-lua-MultiVendor",
-      "repo": "https://github.com/Shadowveil-WotLK/AzerothCore-lua-MultiVendor.git",
-      "type": "lua",
-      "requires": [
-        "MODULE_MOD_ALE"
-      ],
-      "post_install_hooks": [
-        "copy-standard-lua"
-      ],
-      "description": "Multivendor Module written in Lua for AzerothCore! If u want to use it on TrinityCore read the description!",
-      "category": "npc-service",
-      "status": "blocked",
-      "block_reason": "Linker error: Missing script loader function",
-      "order": 5000,
-      "config_cleanup": [],
-      "notes": "Discovered via GitHub topic 'azerothcore-lua'",
-      "last_modified": "2023-12-31T16:40:15Z",
       "fork": false
     },
     {
