@@ -21,6 +21,10 @@
       "reason": "no upstream activity since 2022-04-03",
       "date": "2026-10-10"
     },
+    "55honey/acore_exchangenpc": {
+      "reason": "no upstream activity since 2023-12-30",
+      "date": "2027-01-01"
+    },
     "55honey/acore_sendandbind": {
       "reason": "no upstream activity since 2022-11-03",
       "date": "2026-10-10"
@@ -372,6 +376,10 @@
     "seaferer/aoe-loot---merge": {
       "reason": "archived upstream",
       "date": "2026-10-13"
+    },
+    "shadowveil-wotlk/azerothcore-lua-multivendor": {
+      "reason": "no upstream activity since 2023-12-31",
+      "date": "2027-01-01"
     },
     "shadowveil-wotlk/lua-itemupgrader-template": {
       "reason": "no upstream activity since 2023-04-20",
